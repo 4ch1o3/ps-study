@@ -1,8 +1,11 @@
 import sys
+input = sys.stdin.readline
 
 test = int(input())
 
 for t in range(test):
-    a, b = sys.stdin.readline().rstrip().split()
-    print("Case #", t, end="")
+    a, b = input().split()
+    print("Case #{}:".format(t+1), end=" ")
     print(int(a) + int(b))
+
+   
