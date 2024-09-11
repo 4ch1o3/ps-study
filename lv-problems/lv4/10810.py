@@ -5,14 +5,15 @@ n, m = map(int, input().split())
 # n : amount of basket
 # put balls m times
 
-basket = [0] * 5
+basket = [0] * n
 
-for put in range(m):
+for _ in range(m):
     i, j, k = map(int, input().split())
-    while(i < j):
-        basket[i] = k
+    while(i <= j):
+        basket[i-1] = k
         i += 1
 
-for l in basket:
-    print(basket[l], end='')
-    
+# for i in basket:
+#     print(i, end=' ')
+
+print(*basket)
