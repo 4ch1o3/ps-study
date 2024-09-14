@@ -1,6 +1,14 @@
 import sys
 input = sys.stdin.readline
-print = sys.stdout.write # no automatic newline
 
+arr = []
+for _ in range(10):
+    i = int(input())
+    if i % 42 in arr:
+        continue
+    else:
+        arr.append(i % 42)
 
+print(len(arr))
 
+# => O(n^2)
