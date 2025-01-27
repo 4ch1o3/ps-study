@@ -9,6 +9,10 @@
 # unignore all dirs
 !*/
 
+# ignore output files
 *.o
 *.dSYM
 *.json
+
+# ignore test files
+test.cpp
