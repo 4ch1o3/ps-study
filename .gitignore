@@ -15,4 +15,4 @@
 *.json
 
 # ignore test files
-./test.cpp
+test.cpp
