@@ -1,4 +1,4 @@
-/.vscode
+.vscode/
 
 # ignore all
 *
@@ -11,3 +11,4 @@
 
 *.o
 *.dSYM
+*.json
