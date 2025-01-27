@@ -1,1 +1,10 @@
 .vscode
+
+# ignore all
+*
+
+# unignore with all extensions
+!*.*
+
+# unignore all dirs
+!*/
