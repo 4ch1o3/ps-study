@@ -2,13 +2,12 @@
 
 int main() {
     int n;
-    int quotient, remainder;
-    int sum = 0;
+    long long sum = 0;
 
     std::cin >> n;
 
     for (int i = 1; i < n; i++) {
-        sum += n * i + i;
+        sum += (long) n * i + i;
     }
 
     std::cout << sum << std::endl;
