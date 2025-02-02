@@ -12,7 +12,9 @@
 # ignore output files
 *.o
 *.dSYM
+*.exe
 *.json
 
 # ignore test files
 test.cpp
+tempCodeRunnerFile.cpp
