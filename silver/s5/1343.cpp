@@ -27,7 +27,7 @@ int main() {
     std::cin >> board;
     int len = board.length();
     // int len = sizeof(board) / sizeof(board[0]);
-    int idx = 0;
+    // int idx = 0;
 
     if (!is_even_len(board, len)) {
         std::cout << "-1" << '\n';
