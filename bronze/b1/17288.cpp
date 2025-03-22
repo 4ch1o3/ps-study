@@ -7,10 +7,20 @@ using namespace std;
 int GetConsecutiveThree(string str) {
     int len = str.length();
     int cnt = 0;
+    int i = 0;
+    string temp = "";
+    
+    temp += str[0];
 
-    for (int i = 1; i < 8; i++) {
-        string three;
-        if (str.find(three) != string::npos) cnt++;
+    while (i < len) {
+        if (str[i + 1] == str[i] + 1) {
+            temp += str[i + 1];
+        } else {
+            if (temp.length() == 3) cnt++;
+            
+            temp = str[i + 1];
+        }
+        i++;
     }
     return cnt;
 }
