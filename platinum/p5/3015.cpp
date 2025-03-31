@@ -4,7 +4,9 @@
 #include <stack>
 
 using namespace std;
+
 int main() {
+    FASTIO
     int n;
     long long cnt = 0;
     stack<pair<int, int> > stk; // height, # of this height
@@ -23,7 +25,8 @@ int main() {
                 cnt += stk.top().second;
                 // same height        
                 if (stk.top().first == next.first) {          
-                    next.second += stk.top().second++;
+                    next.second += stk.top().second;
+                    stk.pop();
                     break;
                 }
 
@@ -36,14 +39,14 @@ int main() {
             stk.push(next);
         
         /* DEBUG */
-        cout << "\t\t-----RESULT-----\n";
-        if (stk.empty()) {
-            cout << "\t\tstack is empty\n";
-        } else {
-            cout << "\t\tstack size: " << stk.size() << ", top is: " << stk.top().first << ", top has " << stk.top().second << " same elements" << '\n';
-            cout << "\t\tcount: " << cnt << '\n';
-        }
-        cout << "\t\t----------------\n";
+        // cout << "\t\t-----RESULT-----\n";
+        // if (stk.empty()) {
+        //     cout << "\t\tstack is empty\n";
+        // } else {
+        //     cout << "\t\tstack size: " << stk.size() << ", top is: " << stk.top().first << ", top has " << stk.top().second << " same elements" << '\n';
+        //     cout << "\t\tcount: " << cnt << '\n';
+        // }
+        // cout << "\t\t----------------\n";
     }
 
     cout << cnt << '\n';

@@ -1,6 +1,5 @@
 #define FASTIO std::ios::sync_with_stdio(false); std::cin.tie(0); std::cout.tie(0);
 #include <iostream>
-// #include <string>
 
 using namespace std;
 
@@ -65,9 +64,6 @@ int main() {
         if (pw == "end") break;
 
         // print result
-        // cout << "hasVowel: " << hasVowel(pw) << '\n';
-        // cout << "hasConsecutive: " << hasConsecutiveThree(pw) << '\n';
-        // cout << "hasDoubleLetter: " << hasDoubleLetter(pw) << '\n';
         cout << "<" << pw << "> is " << (check(pw) ? "acceptable.\n" : "not acceptable.\n");
     }
     return 0;
