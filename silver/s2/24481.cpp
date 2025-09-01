@@ -1,3 +1,4 @@
+#define FASTIO ios::sync_with_stdio(0); cin.tie(0); cout.tie(0);
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -12,11 +13,12 @@ void dfs(int x, int d) {
     visited[x] = true;
     depth[x] = d;
     for (int i = 0; i < graph[x].size(); i++) {
-        if (!visited[graph[x][i]]) dfs(graph[x][i], ++d);
+        if (!visited[graph[x][i]]) dfs(graph[x][i], d + 1);
     }
 }
 
 int main() {
+    FASTIO
     int n, m, r;
     cin >> n >> m >> r;
 
@@ -36,7 +38,8 @@ int main() {
     dfs(r, 0);
 
     for (int i = 1; i <= n; i++) {
-        cout << depth[i] << endl;
+        // cout << depth[i] << endl; // TLE
+        cout << depth[i] << '\n'; // AC
     }
     return 0;
 }
