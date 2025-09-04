@@ -1,13 +1,24 @@
+// 2447
 #include <iostream>
 
 using namespace std;
 
 int N; // always power of 3
 
-
+// ***
+// *#*
+// ***
 void draw(int x, int y, int size) {
-    // 다시 생각해보셈!
-
+    if (size == 1) {
+        cout << "*";
+        return;
+    }
+    else if (x / (size / 3) % 3 == 1 && y / (size / 3) % 3 == 1) {
+        cout << " ";
+    }
+    else {
+        draw(x, y, size / 3);
+    }
 }
 
 int main() {
